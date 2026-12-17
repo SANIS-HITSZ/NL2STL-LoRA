@@ -1,0 +1,288 @@
+{
+  "overall": {
+    "total": 14000,
+    "correct": 13885,
+    "format_valid": 14000,
+    "no_cot_violations": 0,
+    "truncated": 0,
+    "accuracy": 0.9917857142857143
+  },
+  "scene": {
+    "郊区巡逻": {
+      "total": 2521,
+      "correct": 2481,
+      "format_valid": 2521,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9841332804442682
+    },
+    "家居生活": {
+      "total": 2671,
+      "correct": 2631,
+      "format_valid": 2671,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9850243354548858
+    },
+    "物流运输": {
+      "total": 3063,
+      "correct": 3061,
+      "format_valid": 3063,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.999347045380346
+    },
+    "外卖配送": {
+      "total": 2854,
+      "correct": 2834,
+      "format_valid": 2854,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9929922915206727
+    },
+    "城市巡逻": {
+      "total": 2891,
+      "correct": 2878,
+      "format_valid": 2891,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9955032860601868
+    }
+  },
+  "task_type": {
+    "Reach-Avoid": {
+      "total": 3500,
+      "correct": 3484,
+      "format_valid": 3500,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9954285714285714
+    },
+    "Multi-Target": {
+      "total": 3500,
+      "correct": 3455,
+      "format_valid": 3500,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9871428571428571
+    },
+    "Either-Or": {
+      "total": 3500,
+      "correct": 3474,
+      "format_valid": 3500,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9925714285714285
+    },
+    "Door Puzzle": {
+      "total": 3500,
+      "correct": 3472,
+      "format_valid": 3500,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.992
+    }
+  },
+  "scene_task_type": [
+    {
+      "scene": "郊区巡逻",
+      "task_type": "Reach-Avoid",
+      "total": 613,
+      "correct": 608,
+      "format_valid": 613,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9918433931484503
+    },
+    {
+      "scene": "郊区巡逻",
+      "task_type": "Multi-Target",
+      "total": 635,
+      "correct": 621,
+      "format_valid": 635,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9779527559055118
+    },
+    {
+      "scene": "家居生活",
+      "task_type": "Reach-Avoid",
+      "total": 648,
+      "correct": 641,
+      "format_valid": 648,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9891975308641975
+    },
+    {
+      "scene": "郊区巡逻",
+      "task_type": "Either-Or",
+      "total": 638,
+      "correct": 626,
+      "format_valid": 638,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9811912225705329
+    },
+    {
+      "scene": "物流运输",
+      "task_type": "Door Puzzle",
+      "total": 772,
+      "correct": 771,
+      "format_valid": 772,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9987046632124352
+    },
+    {
+      "scene": "外卖配送",
+      "task_type": "Either-Or",
+      "total": 716,
+      "correct": 715,
+      "format_valid": 716,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9986033519553073
+    },
+    {
+      "scene": "城市巡逻",
+      "task_type": "Reach-Avoid",
+      "total": 738,
+      "correct": 738,
+      "format_valid": 738,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 1.0
+    },
+    {
+      "scene": "物流运输",
+      "task_type": "Multi-Target",
+      "total": 749,
+      "correct": 748,
+      "format_valid": 749,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9986648865153538
+    },
+    {
+      "scene": "城市巡逻",
+      "task_type": "Multi-Target",
+      "total": 714,
+      "correct": 712,
+      "format_valid": 714,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9971988795518207
+    },
+    {
+      "scene": "城市巡逻",
+      "task_type": "Either-Or",
+      "total": 714,
+      "correct": 713,
+      "format_valid": 714,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9985994397759104
+    },
+    {
+      "scene": "家居生活",
+      "task_type": "Door Puzzle",
+      "total": 656,
+      "correct": 652,
+      "format_valid": 656,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9939024390243902
+    },
+    {
+      "scene": "物流运输",
+      "task_type": "Reach-Avoid",
+      "total": 788,
+      "correct": 788,
+      "format_valid": 788,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 1.0
+    },
+    {
+      "scene": "家居生活",
+      "task_type": "Multi-Target",
+      "total": 689,
+      "correct": 672,
+      "format_valid": 689,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9753265602322206
+    },
+    {
+      "scene": "郊区巡逻",
+      "task_type": "Door Puzzle",
+      "total": 635,
+      "correct": 626,
+      "format_valid": 635,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9858267716535433
+    },
+    {
+      "scene": "外卖配送",
+      "task_type": "Reach-Avoid",
+      "total": 713,
+      "correct": 709,
+      "format_valid": 713,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9943899018232819
+    },
+    {
+      "scene": "家居生活",
+      "task_type": "Either-Or",
+      "total": 678,
+      "correct": 666,
+      "format_valid": 678,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9823008849557522
+    },
+    {
+      "scene": "外卖配送",
+      "task_type": "Multi-Target",
+      "total": 713,
+      "correct": 702,
+      "format_valid": 713,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9845722300140253
+    },
+    {
+      "scene": "城市巡逻",
+      "task_type": "Door Puzzle",
+      "total": 725,
+      "correct": 715,
+      "format_valid": 725,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9862068965517241
+    },
+    {
+      "scene": "物流运输",
+      "task_type": "Either-Or",
+      "total": 754,
+      "correct": 754,
+      "format_valid": 754,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 1.0
+    },
+    {
+      "scene": "外卖配送",
+      "task_type": "Door Puzzle",
+      "total": 712,
+      "correct": 708,
+      "format_valid": 712,
+      "no_cot_violations": 0,
+      "truncated": 0,
+      "accuracy": 0.9943820224719101
+    }
+  ]
+}
